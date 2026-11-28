@@ -94,7 +94,53 @@ Planned risk bands:
 
 These thresholds are prototype heuristics and must be reviewed with veterinary and dairy-production experts before real-world use.
 
----
+---## 🥛 Milk Production Impact
+
+FarmShield is designed to help farmers understand the possible productivity impact of heat stress and preventive cooling actions.
+
+The platform will provide **illustrative milk-impact estimates**, not guaranteed production predictions.
+
+### Inputs
+
+The milk-impact estimate may consider:
+
+- Current and forecast Temperature-Humidity Index (THI)
+- Duration of heat exposure
+- Animal breed, age, and lactation stage
+- Baseline daily milk yield
+- Heat-stress risk score
+- Cooling actions taken
+- Water access and shade availability
+- Feeding schedule
+
+### Calculation Approach
+
+For the MVP, FarmShield will use a transparent, rule-based estimate:
+
+1. Calculate the animal’s heat-stress risk score.
+2. Estimate the potential productivity impact based on the risk level and exposure duration.
+3. Estimate the portion of potential loss that may be avoided through timely cooling, shade, water access, and ventilation.
+4. Display the result as an illustrative range, not a precise prediction.
+
+### Example Output
+
+> **Cow #7 — Heat-stress risk: High**  
+> Estimated potential milk impact without intervention: 1.8–2.4 L today  
+> Estimated milk protected with cooling intervention: 1.2–1.6 L today  
+> Estimated value protected: ₹54–₹72  
+> Confidence: Medium  
+>   
+> *This is an illustrative prototype estimate and does not guarantee actual milk production.*
+
+### Why It Matters
+
+Heat stress can reduce feed intake and milk yield in dairy cattle. Research cited in FAO-related literature found that each additional hour of exposure above 26°C was associated with an approximately 0.5% reduction in daily milk yield. [FAO/AGRIS](https://agris.fao.org/search/en/providers/122436/records/675abfbc0ce2cede71d00e22)
+
+FarmShield uses this relationship only as context for illustrative estimates. Actual milk production depends on breed, health, nutrition, management, lactation stage, and many other farm-specific factors.
+
+### Important Limitation
+
+FarmShield does **not** predict exact milk yield. The productivity calculator is a decision-support feature intended to help farmers compare the potential value of preventive action against its cost.
 
 ## 🌍 Disease-Exposure Context
 
