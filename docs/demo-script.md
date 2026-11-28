@@ -17,6 +17,7 @@ FarmShield aims to provide a simple dashboard with environmental indicators, ani
 - Farm dashboard with simulated animals.
 - Temperature-Humidity Index (THI) monitoring.
 - Heat-stress risk indicators.
+- Milk production impact calculator
 - Heatwave scenario simulation.
 - Preventive cooling checklist.
 - Disease information panel.
